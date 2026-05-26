@@ -1,0 +1,21 @@
+/.gradle
+/build
+/out
+.gradle
+*.class
+*.log
+*.tmp
+*.bak
+*.swp
+
+# IntelliJ
+/.idea
+*.iml
+
+# Build
+/target
+/build
+.gradle
+
+# VS Code
+.vscode/
